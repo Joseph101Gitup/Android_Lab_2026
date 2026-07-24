@@ -5,12 +5,14 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
-    <TextView
-        android:id="@+id/triggerText"
+    <Button
+        android:id="@+id/openSecondButton"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Click me to change background color!" android:textSize="18sp"
+        android:text="Open Second Activity"
+        android:textSize="18sp"
         android:textStyle="bold"
         android:layout_centerInParent="true" />
 
 </RelativeLayout>
+
